@@ -1,0 +1,32 @@
+body {}
+
+.anecdotes {
+    margin-inline: 10vw;
+    margin-top: 10vh;
+    height: 80vh;
+    text-align: center;
+}
+
+.anecdotes__list {
+    display: grid;
+    grid-template-columns: 20% 20% 20% 20%;
+    row-gap: 1em;
+    column-gap: 1em;
+}
+
+.anecdotes__list-item {
+    text-decoration: none;
+    list-style: none;
+    border: dashed rgb(187, 187, 187);
+    border-radius: 0.5em;
+    min-height: 2em;
+}
+
+.anecdotes__anchor {
+    display: block;
+    text-decoration: none;
+    color: rgb(75, 75, 75);
+    height: 100%;
+    align-content: center;
+
+}
